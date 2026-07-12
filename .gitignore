@@ -1,0 +1,46 @@
+﻿# --- OS files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# --- IDE / Editor ---
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.iml
+.vs/
+
+# --- Environment ---
+.env
+.env.local
+.env.*.local
+
+# --- Dependencies ---
+node_modules/
+vendor/
+packages/
+*.dll
+
+# --- Build output ---
+dist/
+build/
+*.tsbuildinfo
+*.pyc
+__pycache__/
+*.pyo
+*.egg-info/
+*.egg
+
+# --- Logs & temp ---
+*.log
+*.tmp
+*.temp
+
+# --- Coverage / Reports ---
+coverage/
+.coverage
+htmlcov/
